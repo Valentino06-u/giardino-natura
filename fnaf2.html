@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>FNAF 2 🎭</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background: linear-gradient(135deg,#050505,#1b1230,#35153d);
+    color:white;
+    font-family:Arial;
+    text-align:center;
+    margin:0;
+}
+
+.navbar{
+    box-shadow:0 0 15px black;
+}
+
+h1{
+    margin-top:30px;
+    color:#ff66cc;
+}
+
+.music-btn{
+    background:#ff66cc;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+.music-btn:hover{
+    background:#ff85d5;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:40px;
+}
+
+.card{
+    background:#b8b8b8;
+    border-radius:15px;
+    padding:15px;
+    width:220px;
+    transition:0.3s;
+    box-shadow:0 0 15px rgba(255,255,255,0.1);
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #ff66cc;
+}
+
+.card p{
+    color:black;
+}
+
+img{
+    width:100%;
+    border-radius:10px;
+    height:220px;
+    object-fit:cover;
+}
+
+.toyfreddy{ color:#8B4513; }
+.toybonnie{ color:#3399ff; }
+.toychica{ color:#ffd700; }
+.mangle{ color:#ff66cc; }
+.wfreddy{ color:#5c3317; }
+.wbonnie{ color:#4b0082; }
+.wfoxy{ color:#b22222; }
+.wchica{ color:#d4a017; }
+.puppet{ color:#111; }
+.bb{ color:#ff3333; }
+.wgolden{color:#ffd700; }
+
+.custom-modal{
+    background:linear-gradient(135deg, #050505, #1b1230, #35153d);
+    color:white;
+    border:2px solid #ff66cc;
+    border-radius:20px;
+    box-shadow:0 0 30px #ff66cc;
+}
+
+.modal-character-img{
+    width:350px;
+    max-width:90%;
+    height:380px;
+    object-fit:contain;
+    border-radius:20px;
+    filter:drop-shadow(0 0 25px #ff66cc);
+    margin-bottom:20px;
+}
+
+#modalTitle{
+    font-size:35px;
+    font-weight:bold;
+}
+
+#modalDescription{
+    color:white;
+    font-size:18px;
+}
+
+.jumpscare-btn{
+    background:#b30000;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    font-size:17px;
+    cursor:pointer;
+}
+
+.jumpscare-btn:hover{
+    background:red;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">🌸 Giardino</a>
+  </div>
+</nav>
+
+<h1>Five Nights at Freddy's 2 🎭</h1>
+
+<button onclick="playMusic()" class="music-btn">
+🎵 Avvia musica FNAF 2
+</button>
+
+<p>
+Qui ci sono i toys e BB...    
+</p>
+
+<div class="container">
+
+<div class="card" onclick="openAnimatronic('toyfreddy')">
+<img src="https://preview.redd.it/why-is-movie-toy-freddy-actually-kinda-cute-v0-6k6rw3goerxe1.jpeg?width=640&crop=smart&auto=webp&s=eef962095ae850f8ccbca38af7d2bb04703a6549">
+<h2 class="toyfreddy">Toy Freddy</h2>
+<p>Freddy ma più grasso e versione gamer.</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('toybonnie')">
+<img src="https://wallpapers.com/images/hd/toy-bonnie-y8z9l3so88f4xo38.jpg">
+<h2 class="toybonnie">Toy Bonnie</h2>
+<p>Lieve miglioramento per bonnie.</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('toychica')">
+<img src="https://i.pinimg.com/736x/67/54/42/6754424e26d36251742a27ae54bef8d1.jpg">
+<h2 class="toychica">Toy Chica</h2>
+<p>Sma- nulla...</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('mangle')">
+<img src="https://wallpapers.com/images/hd/cool-art-nightmare-mangle-fnaf-4q2pyy117mg8sl2u.jpg">
+<h2 class="mangle">Mangle</h2>
+<p>Mangle è figa il design è cold.</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('wfreddy')">
+<img src="https://i.redd.it/95oxcxrnfo941.png">
+<h2 class="wfreddy">Withered Freddy</h2>
+<p>Sempre gigachad🗿.</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('wbonnie')">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST3non_jSNDbcYs7CzPfIQMqVtlgDovLqYVA&s">
+<h2 class="wbonnie">Withered Bonnie</h2>
+<p>FINALMENTE PEAK PEAK DESIGN PER BONNIE🔥🔥🔥.</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('wfoxy')">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLDR6q6K3rnSCv4959ziHBKFdLJYg30VGVrg&s">
+<h2 class="wfoxy">Withered Foxy</h2>
+<p>Sempre figo anche foxy.</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('wchica')">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL7WOSFPCI-bpwccuV6iH1mrbtPqH1EkLHGQ&s">
+<h2 class="wchica">Withered Chica</h2>
+<p>Chica vuole solo un'abbraccio 🥺 perfavore abbraccia il pollo gigante senza braccia.</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('puppet')">
+<img src="https://i.pinimg.com/236x/68/5d/37/685d37a4bf97abed098b0545a15f022b.jpg">
+<h2 class="puppet">Puppet</h2>
+<p>La puppet è sempre figa in qualsiasi design⚫⚪.</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('bb')">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN2NULKcLUVAqfR1IPlBvKaL83dYPXe0rBjA&s">
+<h2 class="bb">Balloon Boy</h2>
+<p>FOTTITI 🖕BB BRUCIA ALL'INFERNO BIMBO RITARDATO, comunque si vede che odio bb? 🤔mmmh.. nahhh.</p>
+</div>
+
+<div class="card" onclick="openAnimatronic('wgolden')">
+<img src="https://i.pinimg.com/564x/1b/5e/ba/1b5eba4a94daac51322994c90537439f.jpg">
+<h2 class="wgolden">Withered Golden Freddy</h2>
+<p>
+Another glow up for golden freddy comunque la dovevano mettere nel secondo film...😒
+</p>
+
+</div>
+
+</div>
+
+<div class="modal fade" id="characterModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content custom-modal">
+
+      <div class="modal-header">
+        <h2 id="modalTitle"></h2>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img id="modalImage" class="modal-character-img">
+        <p id="modalDescription"></p>
+
+        <button onclick="playJumpscare()" class="jumpscare-btn">
+          🔊 Jumpscare
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<audio id="fnafmusic" loop>
+<source src="fnaf2.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="jumpscareAudio"></audio>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+const characters = {
+    toyfreddy: {
+        name: "Toy Freddy 🐻",
+        image: "https://i.redd.it/do-you-guys-prefer-toy-freddy-in-ultimate-custom-night-or-v0-7w9z5iuam2te1.jpg?width=691&format=pjpg&auto=webp&s=4420847c7d637e2482db003993761552af699b15",
+        description: "HAKUNA MATATA RAGAZZI ED ECCOCI QUI CON IL VOSTRO CICCIOFREDDY89.",
+        sound: "toyfreddy-jumpscare.mp3",
+        color: "#8B4513"
+    },
+
+    toybonnie: {
+        name: "Toy Bonnie 🐰",
+        image: "https://i.redd.it/66pp28k3gjs01.png",
+        description: "Non ho niente da dire su toy bonnie tranne che è leggermente meglio di bonnie normale.",
+        sound: "toybonnie-jumpscare.mp3",
+        color: "#3399ff"
+    },
+
+    toychica: {
+        name: "Toy Chica 🐤",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfDlILSsvQ3xu8WDtTohRlzcfz5XW_R3XOsw&s",
+        description: ".....................sh👀",
+        sound: "toychica-jumpscare.mp3",
+        color: "#ffd700"
+    },
+
+    mangle: {
+        name: "Mangle 🦊",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmtrxC-bhhMNHflJeY6sli4N2RuvMBo5QvNA&s",
+        description: "Mangle è un animatronic smontato, ricostruito e appeso tra i corridoi quindi figa come idea scott.",
+        sound: "mangle-jumpscare.mp3",
+        color: "#ff66cc"
+    },
+
+    wfreddy: {
+        name: "Withered Freddy 🐻",
+        image: "https://external-preview.redd.it/withered-freddy-savage-children-redone-v0-JIFNMqgt8IHRoMmDHbfaGQH5nf0EjHTYHssLvrvLMXE.png?auto=webp&s=245849f2b603ad9a0a520161295d2e92eb90a729",
+        description: "Withered Freddy è figo.",
+        sound: "wfreddy-jumpscare.mp3",
+        color: "#5c3317"
+    },
+
+    wbonnie: {
+        name: "Withered Bonnie 🐰",
+        image: "https://pbs.twimg.com/media/G21X-CcWsAA94CQ.jpg",
+        description: "Withered Bonnie ha un design divino senza faccia e con gli occhi rossi bello peak design.",
+        sound: "wbonnie-jumpscare.mp3",
+        color: "#4b0082"
+    },
+
+    wfoxy: {
+        name: "Withered Foxy 🦊",
+        image: "https://i.redd.it/gnmepxo0ed171.jpg",
+        description: "L'unico intelligente che se ne frega della maschera di freddy.",
+        sound: "wfoxy-jumpscare.mp3",
+        color: "#b22222"
+    },
+
+    wchica: {
+        name: "Withered Chica 🐤",
+        image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bb88bb9c-98a6-4914-b55d-b524b7ddb535/dikj7si-ae678a5c-d421-4a05-86a8-f0c8c977d3e0.jpg/v1/fill/w_1280,h_1579,q_75,strp/withered_chica_render__fnaf_blender__by_tyler3dman_dikj7si-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTU3OSIsInBhdGgiOiIvZi9iYjg4YmI5Yy05OGE2LTQ5MTQtYjU1ZC1iNTI0YjdkZGI1MzUvZGlrajdzaS1hZTY3OGE1Yy1kNDIxLTRhMDUtODZhOC1mMGM4Yzk3N2QzZTAuanBnIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.8MSIu-CDtMKv0j0oTZrVs3Q6ky0_-EoAg47QcUwXfbY",
+        description: "Non mi ricordo ma il cupcake c'è sempre anche in fnaf 2 con chica? se vedi questo messaggio me lo dici grazie.",
+        sound: "wchica-jumpscare.mp3",
+        color: "#d4a017"
+    },
+
+    puppet: {
+        name: "Puppet 🎭",
+        image: "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/the-marionette-holding-charlotte-s-dead-body-in-five-nights-at-freddy-s-2.jpg?w=1600&h=1600&fit=crop",
+        description: "La Marionette o Puppet stessa cosa ma il design è sempre peak anche qui.",
+        sound: "puppet-jumpscare.mp3",
+        color: "#ffffff"
+    },
+
+    bb: {
+        name: "Balloon Boy 🎈",
+        image: "https://static.wikia.nocookie.net/fnaf-underworlds/images/6/6b/Ballboy.png/revision/latest/thumbnail/width/360/height/360?cb=20220612141651",
+        description: "Se BB ha 1000 haters io sono uno di loro se ne ha 1 quello sono io e se ne ha 0 significa che sono morto.",
+        sound: "bb-jumpscare.mp3",
+        color: "#ff3333"
+    },
+
+    wgolden: {
+    name: "Withered Golden Freddy 👑",
+    image: "https://i.redd.it/golden-freddys-revenge-v0-4ht38gkr5okb1.jpg?width=5400&format=pjpg&auto=webp&s=dfd28cb0dbec7a8a049e07e693a09efa6adb084b",
+    description: "Ad essere sinceri questa scheda non l'avevo messa prima perchè mi ero dimenticato di lei in fnaf2.",
+    sound: "wgolden-jumpscare.mp3",
+    color: "#ffd700"
+    },
+};
+
+function playMusic(){
+    document.getElementById("fnafmusic").play();
+}
+
+function openAnimatronic(characterKey){
+    const character = characters[characterKey];
+
+    document.getElementById("modalTitle").innerText = character.name;
+    document.getElementById("modalImage").src = character.image;
+    document.getElementById("modalDescription").innerText = character.description;
+
+    document.getElementById("modalTitle").style.color = character.color;
+
+    const modalBox = document.querySelector(".custom-modal");
+    modalBox.style.borderColor = character.color;
+    modalBox.style.boxShadow = "0 0 30px " + character.color;
+
+    const jumpscareAudio = document.getElementById("jumpscareAudio");
+    jumpscareAudio.src = character.sound;
+
+    const modal = new bootstrap.Modal(document.getElementById("characterModal"));
+    modal.show();
+}
+
+function playJumpscare(){
+    const jumpscareAudio = document.getElementById("jumpscareAudio");
+    jumpscareAudio.currentTime = 0;
+    jumpscareAudio.play();
+}
+</script>
+
+</body>
+</html>
